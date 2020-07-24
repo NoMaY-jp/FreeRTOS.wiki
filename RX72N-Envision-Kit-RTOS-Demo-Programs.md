@@ -1,3 +1,9 @@
+## Project folders
+
+Demo/RX700_RX72N_EnvisionKit_GCC_e2studio/<br>
+Demo/RX700_RX72N_EnvisionKit_IAR_e2studio_EWRX/<br>
+Demo/RX700_RX72N_EnvisionKit_Renesas_e2studio_CS/<br>
+<br>
 When you want information of RX72N Envision KIT, please look at the following pages.<br>
 <br>
 [https://github.com/renesas/rx72n-envision-kit/wiki/home](https://github.com/renesas/rx72n-envision-kit/wiki/home) (English)<br>
