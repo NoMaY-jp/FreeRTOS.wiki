@@ -88,7 +88,7 @@ Screen snap shots are as followings:
 ![](https://github.com/NoMaY-jp/FreeRTOS/wiki/data/RX72N_EnvisionKit_RTOSDemo_33.png)<br>
 ![](https://github.com/NoMaY-jp/FreeRTOS/wiki/data/RX72N_EnvisionKit_RTOSDemo_34.png)<br>
 
-## How to test RTOS Demo programs
+## How to confirm RTOS Demo programs
 
 ### Simple Blinky Demo
 
