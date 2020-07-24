@@ -1,1 +1,1 @@
-[RX72N Envision Kit RTOS Demo programs](https://github.com/NoMaY-jp/FreeRTOS/wiki/RX72N-Envision-Kit-RTOS-Demo-programs#rx72n-envision-kit-rtos-demo-programs)
+[RX72N Envision Kit RTOS Demo Programs](https://github.com/NoMaY-jp/FreeRTOS/wiki/RX72N-Envision-Kit-RTOS-Demo-Programs#rx72n-envision-kit-rtos-demo-programs)
