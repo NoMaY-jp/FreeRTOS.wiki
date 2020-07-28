@@ -1,10 +1,7 @@
-## Project folders
-
-Demo/RX700_RX72N_EnvisionKit_GCC_e2studio/<br>
-Demo/RX700_RX72N_EnvisionKit_IAR_e2studio_EWRX/<br>
-Demo/RX700_RX72N_EnvisionKit_Renesas_e2studio_CS/<br>
-<br>
 When you want information of RX72N Envision KIT, please look at the following pages.<br>
+<br>
+[https://www.renesas.com/us/en/products/software-tools/boards-and-kits/eval-kits/rx72n-envision-kit.html](https://www.renesas.com/us/en/products/software-tools/boards-and-kits/eval-kits/rx72n-envision-kit.html) (English)<br>
+[https://www.renesas.com/jp/ja/products/software-tools/boards-and-kits/eval-kits/rx72n-envision-kit.html](https://www.renesas.com/jp/ja/products/software-tools/boards-and-kits/eval-kits/rx72n-envision-kit.html)  (Japanese)<br>
 <br>
 [https://github.com/renesas/rx72n-envision-kit/wiki/home](https://github.com/renesas/rx72n-envision-kit/wiki/home) (English)<br>
 [https://github.com/renesas/rx72n-envision-kit/wiki/ホーム](https://github.com/renesas/rx72n-envision-kit/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)  (Japanese)<br>
@@ -12,6 +9,18 @@ When you want information of RX72N Envision KIT, please look at the following pa
 When you want information of RTOS Demo programs, the following page may give you some hints.<br>
 <br>
 [https://www.freertos.org/RX700_RX71M_Renesas_GCC_IAR.html](https://www.freertos.org/RX700_RX71M_Renesas_GCC_IAR.html)<br>
+<br>
+When you want information of RXv3 port layer supporting RXv3's double precision FPU, the following page may help you.<br>
+<br>
+[https://forums.freertos.org/t/any-plan-of-renesas-rxv3-port-layer-supporting-rxv3s-double-precision-fpu/9931](https://forums.freertos.org/t/any-plan-of-renesas-rxv3-port-layer-supporting-rxv3s-double-precision-fpu/9931)<br>
+[https://github.com/FreeRTOS/FreeRTOS-Kernel/pull/104](https://github.com/FreeRTOS/FreeRTOS-Kernel/pull/104)<br>
+[https://github.com/FreeRTOS/FreeRTOS/pull/167](https://github.com/FreeRTOS/FreeRTOS/pull/167)<br>
+
+## Project folders
+
+Demo/RX700_RX72N_EnvisionKit_GCC_e2studio/<br>
+Demo/RX700_RX72N_EnvisionKit_IAR_e2studio_EWRX/<br>
+Demo/RX700_RX72N_EnvisionKit_Renesas_e2studio_CS/<br>
 
 ## Build environment
 
@@ -22,7 +31,7 @@ e2 studio v2020-07 (not including compiler)<br>
 CS+ for CC V8.04.00 (including CC-RX V3.02.00)<br>
 EWRX V4.14.1 (including ICCRX V4.14.1.5408)<br>
 
-## Code generator and additional files (These are necessary only to re-generate code.)
+## Code generator and additional files (necessary only to re-generate code.)
 
 RX SmartConfigurator (e2 studio plugin version) V2.6.0 (included in e2 studio)<br>
 RX SmartConfigurator (standalone version) V2.6.0<br>
