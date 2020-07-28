@@ -54,9 +54,17 @@ Connect RX72N Envision KIT's ECN1 micro USB connector and PC' USB port to enable
 
 Do the following steps as you usually do (or as RX72N Envision KIT's wiki describes it).
 
-(1) Import the project.<br>
+(1) Import the project. (In case of IAR project, setup EWRX path.)<br>
 (2) Build it.<br>
 (3) Download it then start debugging to run it.<br>
+
+Screen snap shots are as followings:
+
+![](https://github.com/NoMaY-jp/FreeRTOS/wiki/data/RX72N_EnvisionKit_RTOSDemo_11.png)<br>
+![](https://github.com/NoMaY-jp/FreeRTOS/wiki/data/RX72N_EnvisionKit_RTOSDemo_15.png)<br>
+![](https://github.com/NoMaY-jp/FreeRTOS/wiki/data/RX72N_EnvisionKit_RTOSDemo_12.png)<br>
+![](https://github.com/NoMaY-jp/FreeRTOS/wiki/data/RX72N_EnvisionKit_RTOSDemo_13.png)<br>
+![](https://github.com/NoMaY-jp/FreeRTOS/wiki/data/RX72N_EnvisionKit_RTOSDemo_14.png)<br>
 
 ### CS+ for CC & CC-RX
 
