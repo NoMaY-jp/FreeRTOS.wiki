@@ -20,7 +20,7 @@ When you want information of RXv3 port layer supporting RXv3's double precision 
 
 Demo/RX700_RX72N_EnvisionKit_GCC_e2studio/<br>
 Demo/RX700_RX72N_EnvisionKit_IAR_e2studio_EWRX/<br>
-Demo/RX700_RX72N_EnvisionKit_Renesas_e2studio_CS/<br>
+Demo/RX700_RX72N_EnvisionKit_Renesas_e2studio_CS+/<br>
 
 ## Build environment
 
